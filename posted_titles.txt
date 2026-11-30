@@ -5855,3 +5855,19 @@ A ~4.0 Ga fragment related to magnesian‐suite rocks in Luna‐16 soil sample
 Morphological Analysis of Jupiter's Southern Polar Cyclones
 Single‐Digit‐Meter‐Scale Distribution of Lunar Surface Water Revealed by Chang'e‐6 In Situ Multispectral Imaging
 Single‐Digit‐Meter‐Scale Distribution of Lunar Surface Water Revealed by Chang'e‐6 In Situ Multispectral Imaging
+Magmatic Modifications of Impact Craters on the Moon, Mars and Venus
+Magmatic Modifications of Impact Craters on the Moon, Mars and Venus
+SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems
+MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?
+BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization
+Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning
+LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction
+RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation
+Endogenous and Exogenous Memory for World Action Models
+Agent Learning from Single-Feedback Deployment Experience
+Steering Automated Scientific Discovery via Audited Epistemic Exploration
+RawMoment: Recovering the Sharp Moment via Generative RAW-to-RGB Deblurring
+LeanWAM: Learning Latent World Action Models from Frozen Video Models
+TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing
+VideoCoS: When Do Executable World States Help Video Reasoning and Generation?
+Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling
