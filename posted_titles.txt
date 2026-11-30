@@ -5871,3 +5871,74 @@ LeanWAM: Learning Latent World Action Models from Frozen Video Models
 TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing
 VideoCoS: When Do Executable World States Help Video Reasoning and Generation?
 Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling
+Composition gradients in sub-Neptunes
+Lunar tidal friction reexamined under climate dynamics
+Assessing Planetary Stability and Long-term Habitability in Nearby Stellar Binaries: 70 Oph, 36 Oph, γ Leo
+Anchoring the Chromospheric Activity–Rotation Relation: A Study of the Pleiades and Group X
+Thermal Evolution of Lava Planets Across System Ages: Predictions for Hell of a Survey
+Tidal Response of Ganymede With a Dynamic Compressible Ocean
+Juno Observations of Magnetosphere‐Ionosphere Coupling Currents at Jupiter: Dependence on Magnetic Local Time
+Juno Observations of Magnetosphere‐Ionosphere Coupling Currents at Jupiter: Dependence on Magnetic Local Time
+Effect of tidal gravity and planetary rotation on the retrieved atmospheric abundances of close-in exoplanets
+An all-sky catalogue of Be transition stars from WISE and Gaia
+The Moon needs its own official time: scientists can’t agree on what it should be
+Remote Sensing, Vol. 18, Pages 4152: Repeatability of an Integrated Bio-Optical Protocol and Product-Specific Validation of GOCI-II Rrs, Chlorophyll-a, and Total Suspended Matter Products in Korean Coastal Waters
+Remote Sensing, Vol. 18, Pages 4131: Mars Ground&ndash;Air Collaborative Localization Method Based on Image Generation Model
+Remote Sensing, Vol. 18, Pages 4129: Machine-Learning Retrieval of Hourly GOCI-II Total Suspended Matter in Turbid Korean Coastal Waters with Blocked Cross-Validation and Conformal Uncertainty
+Remote Sensing, Vol. 18, Pages 4119: SCaRNet: Spatial Crater Representation for Resource-Efficient Onboard Planetary Perception
+Remote Sensing, Vol. 18, Pages 4090: An Automated Workflow for True Color MARCI Polar Mosaics and Seasonal Cap Extraction: Applications to Mars&rsquo; Southern Polar Seasonal Cap
+EponaX: Recipes for Training and Deploying World-Action Models in the Real World
+LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model
+More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation
+WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration
+REE: A Scientific Research Entrance Exam for AI Agents
+LEAP: Lean as Policy for Verifiable Robot Control
+KVAE-3.0: Extending Tokenizers Capabilities with Latent Alignment
+MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory
+ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision
+DMTP: A Better First Token for Block Drafting via MTP
+MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds
+Intrinsic Layers: Unifying Amodal Layering and Intrinsic Decomposition for Object Editing and Cross-Scene Reinsertion
+GUI-JEV: Grounded Action Selection for Fast GUI Automation
+AliceAI-Foundation-80B-A3B-Base
+Bathys: Advancing Deep Search Agents
+FiatLux: Video Relighting with Lightgrams and Reciprocal Illumination Learning
+Reconsolidatable Streaming 3D Reconstruction
+MaLiang: Painting Playable Game Worlds from Numbers
+μ-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents
+Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models
+Iris Content Guard: Conversation Review at Scale
+Monitoring Activations for Real-Time Detection of Cyber Misuse
+HABI-12K: A Synthetic Indoor World Dataset
+ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?
+A Mesh to Remember: Persistent Appearance for Interactive Video Worlds
+Entity3R: An End-to-End Entity-Aware Geometric Foundation Model
+DSArena: Evaluating LLMs as Data Science Agents through Human Preferences
+Verifying Visual Claims Step by Step for On-Policy Distillation
+PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090
+Ternix: Learning and Deploying Ternary Language Models with Shared Scaling
+G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning
+Learning to Persist in Visual Search
+Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes
+DecisionReplay: A Corpus and Offline Simulator for Ensembling Decision Models
+Measuring Answer-Gate Selection in Multimodal Self-Training: Held-Out Accuracy on Generated Counting Tasks
+MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses
+TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator
+VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding
+Effects of Structural Reward Shaping on Biophysical Properties in RL-Trained Plasmid Generators
+One Representation to Rule Them All -- Open-Vocabulary Change Detection from Text or Visual Examples
+VASP: Visual-anchored Agent for Scientific Poster Generation
+Data Center Constructions in the United States: When and How does Local Resistance Succeed?
+Streaming Tax: Can Streaming VLMs Replace Their Offline Parents?
+Platonic Representations under Lossy Observations: Reliability-Corrected Estimation of Cross-Modal Alignment
+A Mutual Information Perspective on Combining Sample-Wise and Feature-Wise Contrastive Learning
+Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery
+SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models
+StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos
+You CAN Teach an Old Model New Tricks: Domain Adaptation via Complementary Subspace Expansion
+FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video
+ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure
+CoSMo: A Compact Spectral Space of Body Motion in Video
+FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation
+RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation
+Revisiting RadioGalaxyNET: modern detectors for radio galaxy detection and host identification
