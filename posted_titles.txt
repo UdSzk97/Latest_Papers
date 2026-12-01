@@ -5942,3 +5942,80 @@ CoSMo: A Compact Spectral Space of Body Motion in Video
 FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation
 RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation
 Revisiting RadioGalaxyNET: modern detectors for radio galaxy detection and host identification
+Blazars through the eyes of REDSoX and GOSoX
+Global distribution of Martian magnetosonic waves and their effects on ionospheric electrons
+Non-monotonic oxygen ion escape during the transition from an induced to an intrinsic Martian magnetosphere
+Molecular mapping of an exoplanet with JWST: Detection of NH3 and HCN in the temperate super-Jupiter Epsilon Indi Ab
+Mass spectral evidence for iron sulfate in Venus’ cloud aerosols
+Prevailing views on the co-evolution of life and oxygen
+Native Scalable Memory Models with Transformers
+LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?
+Eidetic Code World Model
+EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory
+MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?
+Skill-Venus: Towards Agent-Oriented Skill Search
+Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation
+Mundo: Towards Customizable World Models
+AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?
+DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video
+Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding
+When Does Temporal Grounding Help Video Reasoning?
+ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent
+Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory
+LiT: Towards Efficient Training for Continual Learning Intelligence
+EmbodiedBrain: 3D Visual Harness for Embodied Agents
+ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing
+PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning
+Vision in the Era of Agents: Toward Recursive Self-Improvement
+LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant
+Native Position Reindexing for Sparse Attention
+Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model
+RoboRecast: Intent-Preserving Demonstration Augmentation via Diagnosis-Driven Optimization
+Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation
+ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression
+Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds
+FrontierVideo: Benchmarking Coding Agents for Professional Video Production
+ANON: Asymmetric and Narrated Outward-expansion Network for Photo Composition Repair
+Kiln: Asynchronous Flow for Artist Mesh Generation, Editing, and Refinement
+IrisMix: Compositional Makeup Transfer and Editing with Layered Diffusion
+RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving
+Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation
+When to Respond, Where to Ground: Streaming 3D Affordance Grounding
+Adversarial Procedural Modeling: Learning Programs for Building Interiors
+Granite Docling V2: Technical Report
+Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents
+Progress-Aware On-Policy Distillation for Multimodal Agents
+VimRobo: Empowering Spatio-Temporal Reasoning over Long-Horizon Embodied Experience via In-Context Scene Relation Reconstruction
+Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation
+Sharing Corrections across Tasks: A Study of Generalizable Action Editing for Pretrained Robot Policies
+Metacognitive Unison Self-Evolution
+SE-JEPA: Self-Evolving Latent World Models
+RAR^2: Reliability-Aware Rubrics as Rewards for Reinforcement Learning
+TransHarness: From Benchmark Overfitting to Transferable Harness Evolution
+Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors
+Tracing LLM Bias across Training: an Empirical Study on Bias Emergence, Training Configurations, and Mechanisms
+Privileged Teachers Were Never About Teaching Knowledge:They Were Thinking Switches All Along
+TERZI: Three-dimensional Garment Generation and Retargeting via Optimization-free Inference
+RxnPFN: Towards Universal Training-free Prediction of Reaction Properties from Enantioselectivity to Yield
+Clipstral: Image, Video, and Multilingual Text Embedder
+Beyond Task Success: A Tool-Use Agent Efficiency Benchmark
+IdeaReward: Benchmarking and Training Reward Models for Research Idea Generation
+From Knowing to Judging Temporal Relations in Video LLM-as-a-Judge via Self-Generated Comparisons
+Less Is More: Semantic Curation of Earth Observation Data for Self-Supervised Learning
+Acting on Recorded Events: Agentic Viewpoint Authoring via Dynamic Target Grounding and Correction
+Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation
+Measure Then Revise: Budgeted Compute Routers From a Harness Self-Improvement Loop
+What Compact MoE Models Reveal About Coding Harnesses
+Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction
+Semantic Detour Flow: Pixel Diffusion that Decides Semantics First
+Manifold Pretraining Engineering: Right Geometry, Right Time, Right Place
+LandV: Multimodal World Modeling for Autonomous Driving via Modality-Aligned Asymmetric Dual-Stream Architecture
+TeleMedBench: Evaluating Clinical Agents in Interactive Online Consultations
+HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?
+Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models
+Beyond Hierarchical Alignment: Distilling Teacher Diversity for Brain Visual Decoding
+LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics
+What Makes Decoder-Based Sentence Embeddings Strong? Rethinking Encoder and Decoder Architectures for Sentence Embeddings
+Steering Out of the Loop: Does Weight-Space Programming Add Reasoning Ability?
+Teaching Students to Stand on Their Own: Distilling Vision Foundation Models for Fine-Grained Few-Shot Class-Incremental Learning
+Osler: Open Medical Decision Models and MedDecide-Bench
