@@ -6083,3 +6083,35 @@ VeriScope: Measuring Verification-Ready Verilog Artifacts
 Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes
 HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?
 Spectral World Renderer: Unified 3D Hyperspectral Unmixing
+Chemical bonds essential to life formed abiotically in ancient celestial bodies
+Evidence of abiotic phosphorylation in samples from asteroid Bennu
+Remote Sensing, Vol. 18, Pages 4180: Lunar Surface Ages in the Chang&rsquo;e-6 Landing Region from GLCM Texture Features
+Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors
+Steering What VLMs Should See Beyond the Limits of Prompting
+Diff4Diff: Differential Activation Quantization for Diffusion Transformers
+Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents
+EZCAM: Data, Benchmark, and Policy for Embodied Photography
+SCoPE: Leveraging Search and Confirmatory Patterns in Eye-Gaze Improves Gaze-Guided Medical Image Analysis
+LoopVGGT: Training-Free Looped Vision Geometry Transformers
+Policy-Constrained Causal Repair for Tool-Using Agents
+MySAM: Inverting Any Object Identity into the Prompt Space of SAM3
+Agentic Group Evolution For Frontier Scientific Discovery
+RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?
+DramaFlow: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production
+EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability
+Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts
+DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes
+MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents
+Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models
+ICAD: Search-based Algorithm for CAD Reconstruction
+RoadState: A Domain-Prior-Enhanced Vision-Language System for Industrial-Grade Lane-Level Map Updating
+OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights
+Diffusion Large Language Models as Judges: Accuracy, Latency and Biases
+TerminalWorld Multimodal: Agentic Terminal Use Is Visual
+Steering Policies with Emergent Registers
+CoRest: Multi-View Image Restoration with Geometric Guidance
+Decision Models as Rerankers: Matching Commercial Rerank APIs at a Fraction of the Cost
+Mighty Models, Terrible Teammates
+Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints
+Stereo Geometry Transformer
+Quantum Negativity Is Monogamous
