@@ -6019,3 +6019,67 @@ What Makes Decoder-Based Sentence Embeddings Strong? Rethinking Encoder and Deco
 Steering Out of the Loop: Does Weight-Space Programming Add Reasoning Ability?
 Teaching Students to Stand on Their Own: Distilling Vision Foundation Models for Fine-Grained Few-Shot Class-Incremental Learning
 Osler: Open Medical Decision Models and MedDecide-Bench
+Aging in space: Space weathering age of S-type and V-type asteroid families from the Sloan Digital Sky Survey
+Resolving inhomogeneous hot and ultra-hot Jupiter atmospheres with ANDES: Insights from simulated ELT observations
+Orbital Architecture of Super-Earth–Cold-Jupiter Systems from Transit Duration Ratios
+Metallicity Does Not Reorder Line-to-line Sensitivity to Granulation in Solar-like Stars
+Galactic-scale Distribution of 10Be and Its Implications for the Early Solar System 10Be/9Be
+Follow the Sulfur: From Ice Chemistry in the Presolar Nebula to Organosulfur Reservoirs in Small Bodies
+Tidal Modulation of Microseismicity Increases With Seismic Coupling on Oceanic Transform Faults
+Tidal Modulation of Microseismicity Increases With Seismic Coupling on Oceanic Transform Faults
+New lava tube candidates on the Moon from the high-resolution GRAIL GL1800F lunar gravity model
+Zero-aperture extrapolation methods for cometary astrometry
+The rotation period of the near-Earth comet (875163)&nbsp;1998&nbsp;SH<sub>2</sub> and the limits of a single-apparition phase curve
+Origin of Venus’ Clouds Investigated with a Cloud Microphysics Model
+Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond
+Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation
+VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation
+Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem
+CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models
+Freehand: The Bitter Lesson Comes to Agent Harnesses
+EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training
+LeanWAM: Lean Imagination for Efficient World Action Model Training
+EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback
+MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory
+DominoPlanner: Making Physical Dynamics Programmable in Video Generation
+Zero-Data On-Policy Self-Evolution of Large Language Models
+DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors
+DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing
+InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research
+ProxyVerse-15K: Scaling Editable 3D Proxies for Real Video through Harness Distillation
+LegoReview: Scaling Code Review Data with Verification from Pull Request Histories
+VaRL: Value-assisted Reinforcement Learning for Diffusion Post-Training
+WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation
+RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents
+Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training
+SCENARIO: Physically Controllable Video Generation with Physical Scene Guidance
+DuoEdit: A Unified Local Video Editing Model Learning Only Two Primitive Operators
+RoMA: VLM as Universal Robot Policy via Environment Scaling
+LiveCraft: Benchmarking Long-Horizon Visual Agents in Real-Time Open Worlds
+LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning
+ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes
+GROW: A Diagnostic Egocentric VideoQA Benchmark for Orchard Decision Reasoning
+MLLM-as-an-Annotator: Online Video Annotation for On-Policy Self Distillation
+Endogenous Forgetting in RL Post-Training
+SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures
+Tracking over a Thousand Objects with Frozen SAM
+WorldCompiler: Learn What the View Shows, Execute How the World Changes
+Stable3R: Streaming 3D Reconstruction with Stable Geometric References
+Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget
+Rattan: Growing Meshes with Structured Discrete Flows
+A Simple Yet Effective Agent for Open-World Aerial Object Search
+Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors
+Can VLMs Reason When to Stop for Human Safety?
+One Offset, Many Models: A Weight-Space Audit of Decision Models
+OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding
+PoolBot: A Humanoid Robot for Playing Complete Racks of Pool
+PerturbGS: Fast and Scalable Gaussian Splatting via Camera Perturbations
+GroupRef: Benchmarking and Improving Identity-Faithful Video Generation with Multi-Person References
+Fast 4-bit KV-Cache Decoding on Hopper GPUs Without FP4 Hardware
+World As a Program: Programmable Spatial Reasoning for Multimodal LLMs
+Instinct-Reranker: From Ranking to Decisions in Retrieval
+RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop
+VeriScope: Measuring Verification-Ready Verilog Artifacts
+Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes
+HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?
+Spectral World Renderer: Unified 3D Hyperspectral Unmixing
