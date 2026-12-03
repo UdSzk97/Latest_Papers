@@ -6115,3 +6115,61 @@ Mighty Models, Terrible Teammates
 Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints
 Stereo Geometry Transformer
 Quantum Negativity Is Monogamous
+Detecting Solar-like Oscillations in the Highest-mass TESS Giants
+Evidence of Consistent Quasi-periodic Oscillations in Multiple TESS Optical Observations of the Active Galaxy RBS 1576
+Asteroseismology of the Gaia SB2 HD 70510: from Radial Modes to Component Masses
+Cyclones in Hothouse Climates
+Substantial hot Jupiter formation through galactic perturbations of old wide binary stars
+The START Mission: Probing the 2029 Apophis Flyby via a Low-cost Geocentric SmallSat
+EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments
+Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model
+Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding
+3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities
+DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models
+Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning
+WAMderer: Spatially Grounded World-Action Model for Coherent Traversals
+DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory
+PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization
+MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution
+fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding
+WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation
+JeVLM: System 1.5 Made Easy for VLMs
+VERVE: Verified Visual Search
+Rover: Interaction-Preserving Video Reshooting
+WASP: Continual Weight Adaptation for Streaming LLM Personalization
+PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing
+Synchro: Learning a Unified Video World Model with View-Time Autoregression
+STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification
+AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly
+UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory
+Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds
+Exceeding Structural Pruning for Diffusion Transformers without Training
+MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision
+GameSWE: Evaluating Coding Agents in Live Game Runtimes
+Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation
+PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction
+EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation
+GRAVITY: Physically Grounded Audio-Visual Object Removal
+RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video
+Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics
+VideoBanana: Agentic Multi-Turn Conversational Video Editing
+Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents
+AnyH: One Action-Chunking Policy for Any Execution Horizon
+SAVERA: Bridging Frozen Vision and Language Models via Sparse Alignment and Visual Evidence Reuse
+Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug
+AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs
+Do AI Assistants Fetch Empty Pages More? A Pre-Specified Log Study of ChatGPT-User Fetches, Referred Visits and Index Crawls on a Long-Tail Site
+DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation
+Characterizing Latent Reasoning Dynamics in LLMs
+World Turing Machine: Learning Read-Write Memory for 3D Worlds
+Rethinking Cross-View Geo-Localization: A Probabilistic Motivation
+SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models
+Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos
+EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation
+Crashtral: A Foundation Model for Full-Vehicle Crash Simulation
+Radio2Map: Reading 3D Cities from Sparse Radio Measurements with an Image Editor
+Pattern Recognition of Battery Material Dynamics in Global Trade Data
+PROPS: Can Visual Generators Keep the Current Look of a Prop?
+Supervise Relations, Not Answers: Relational State Identification for Spatial World Models
+Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement
+CORO-V: Consistent Orientations of Multiple Objects in Video
