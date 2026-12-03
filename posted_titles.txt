@@ -6173,3 +6173,15 @@ PROPS: Can Visual Generators Keep the Current Look of a Prop?
 Supervise Relations, Not Answers: Relational State Identification for Spatial World Models
 Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement
 CORO-V: Consistent Orientations of Multiple Objects in Video
+Mars’ dynamic habitability, past and present
+KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models
+Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research
+Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation
+Fast and Adaptive Visual Memory for Video and World Models
+SWGDN: Improving Gated Delta Networks with Sliding-Window Attention
+Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs
+Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction
+Werracle v2.0: Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance, and Formally Verified Liquidation Models
+Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context
+What Survives Preregistered Testing in Multi-Agent Handoffs?
+GovernRAG: Governance of Retrieval and Response Generation
