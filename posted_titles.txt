@@ -6185,3 +6185,63 @@ Werracle v2.0: Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveill
 Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context
 What Survives Preregistered Testing in Multi-Agent Handoffs?
 GovernRAG: Governance of Retrieval and Response Generation
+The suns of Jupiter
+Catching the reflected light of distant Jupiters
+Time to Ground: Can GUI Grounding Match Human Efficiency?
+Recurloop Transformer: Superposition Across Depth and Tokens
+PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act
+Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky
+Agentic Geometric Perception
+USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation
+From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training
+AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression
+Grounded Policy Learning for Computer Use Agents
+WBench-Long: Benchmarking Interactive World Models from Minute to Hour
+Rethinking Active Perception with Passive VLMs
+Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents
+ABot-World-0.5: Reliable Physical Intelligence via Scaling
+AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition
+Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?
+DR Tulu 2: Scaling Simulated Environments for Deep Research Agents
+TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction
+Native Autoregressive Few-step Video Diffusion Model
+Programmatic Multimodal Memory: Learning to Read Long Videos with Code
+Compatible Multimodal Continual Learning Across Model Upgrades
+TensorLean: Formal Verification of Production GPU Kernels
+What and Where: Side-Decoupled Language-Image Pre-Training
+CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning
+RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine
+Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models
+ZoomLynx: Learning to Zoom In on What Matters
+SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding
+Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games
+Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World
+Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents
+PixelProof: Visual Question Generation through Forward-Inverse Agreement
+Sol^{3}: Accelerating Video Diffusion for Free via Hierarchical Sparse Attention Routing
+SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning
+Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours
+Predict the Product, Not the Observation: Product-Level World Models for Coding Agents
+InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning
+KnowinAgent-for-RoboDojo Technical Report
+Rethinking Text Simplification Evaluation as Preference Learning
+Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing
+LoongForge-Embodied: A Unified Framework for Training Heterogeneous Embodied Models
+Self-Reinforcing Creativity in Diffusion Generative Models
+GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games
+Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning
+EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents
+PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation
+DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator
+Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning
+ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?
+D^2RO: Local-Global Dual-Relation Reading Order Prediction in End-to-End Document Layout Analysis
+Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech
+Native Draft Architectures for Speculative Decoding in the Coding Era
+Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights
+A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange
+PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs
+A transductive framework for boosting zero-shot out-of-distribution detection
+Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores
+Complete3D: Unified 3D Scene Reconstruction and Completion
+DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR
