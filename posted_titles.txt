@@ -6245,3 +6245,18 @@ A transductive framework for boosting zero-shot out-of-distribution detection
 Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores
 Complete3D: Unified 3D Scene Reconstruction and Completion
 DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR
+Timescales of Steady Solar Wind Conditions at Mercury
+Timescales of Steady Solar Wind Conditions at Mercury
+LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration
+Probabilistic Transformers for Generative Models
+Variable-size Discovery and Representation of Atomic Propositions
+NetHack+: A Configurable Environment for Long-Horizon Agent Research
+Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild
+Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω
+From Intervention to Skill: Evolving Small--large Language Model Collaboration
+Towards Training Your Language Flow Model from Scratch
+SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging
+Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex
+A possible path towards intelligence
+Nostos: Towards Place Permanence in Interactive World Generation
+SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees
