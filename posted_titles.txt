@@ -6269,3 +6269,6 @@ Copanion: Towards a Trustworthy Autonomous Research Agent
 Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal
 ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments
 SkillVec: Extracting Composable Skills via Weight-Space Editing
+Hydrodynamic outflows from the proto-lunar disk and the origin of the Earth-Moon volatile dichotomy
+Elastic thickness and surface heat flux estimates for Uranus’s major satellites from limb profile variance spectra
+Impact cratering in layered targets: Concentric craters as probes of subsurface strength
