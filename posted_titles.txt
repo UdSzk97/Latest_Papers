@@ -6260,3 +6260,12 @@ Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex
 A possible path towards intelligence
 Nostos: Towards Place Permanence in Interactive World Generation
 SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees
+Shallow Craters, Convex Floors, and Fractures on Callisto Craters May Be Caused by Deformation in an Undifferentiated Crust
+Formation of Amorphous Carbonates From Cryogenic Experiments
+TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute
+Diffusion-Based View Synthesis Revisited
+IPE: Inverse Physics Engine for Video
+Copanion: Towards a Trustworthy Autonomous Research Agent
+Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal
+ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments
+SkillVec: Extracting Composable Skills via Weight-Space Editing
