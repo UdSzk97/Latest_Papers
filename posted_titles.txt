@@ -6291,3 +6291,58 @@ The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions
 CoRe: Jointly Learning Contextual Representations for Understanding and Generation
 WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation
 ProxyCam: Extreme-View Video Reshooting with Proxy Representation
+Inferring Planetary Seismicity With Minimal Seismic Observations
+Impact Events on LL Chondritic Parent Bodies: Evidence From Shock Records and Impactor Source of Northwest Africa 12520 LL6 Impact Melt Breccia
+Accumulation, transformation and immobilization of atmospheric mercury in karst soil–water systems revealed by Hg isotope signatures
+More impact structures in Wyoming's secondary crater field
+BOWIE-ALIGN: comparing the atmospheric composition of seven hot Jupiters using retrievals on JWST NIRSpec/G395H spectra
+BOWIE–ALIGN: insights into gas giant formation from the colours of aligned and misaligned hot Jupiters
+The EBLM project – XIX. The absence of radius inflation in a homogeneous analysis of 66 Northern low-mass eclipsing binaries
+The EBLM project – XX. Absolute dynamical masses of five low-mass eclipsing binaries, and an evaluation of mass estimation methods
+Atmospheric constraints and transit-timing variations of HAT-P-36 b over 14 years
+Stunning first images from NASA’s Roman telescope bring some astronomers to tears
+The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission
+No recent long-lived habitable states on Venus due to spin–climate interaction
+ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments
+CodeV: Taming Video Generation via Agentic Coding
+Toward Social World Models: Emergent Stories and Playable Cinematic Worlds
+PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game
+VideoPkg: Bringing Code-as-Action to Small Video Agents
+EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars
+Robots Should Not Start Over
+BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation
+Asynchronous Agentic Poisoning
+GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos
+Denoising Predictive Coding: End-to-End Generative World Models
+NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems
+What Transfers to Action: Linking VLM Capabilities to VLA Performance
+Projective Steering of In Situ-Identified Attention Heads Improves Directional Relation Prediction in Vision-Language Models
+Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models
+The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open
+AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics
+Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation
+Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes
+ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents
+StereoViT: Stereo Vision Transformer for Robust Robot Manipulation
+Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates
+WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents
+Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence
+O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding
+AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems
+The Style of Thinking: Linguistic Fingerprints of Reasoning Traces
+Probing Pretrained Image Generators for Universal Vision Tasks
+Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples
+EventWorld: Forecasting Future Geometry from Events Alone
+Synthetic Triangulation Matting for Translucent Color-Key Assets
+Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning
+PAT: A Local Physical Agent That Teaches Its Own VLA
+Out of Book: Predicting Human Chess Moves When Opening Theory Disappears
+Beyond Pixels: Grounding Video World Models with State-Centric Information
+InterPlay: Bridging Physical Simulation and Flexible Video Generation
+Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents
+A symplectic genus 2 surface in an exotic CP^2#2mathbb{CP}^2 with simply connected complement
+Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction
+Motion-Language Alignment Without Paired Motion-Text Supervision
+One2multi Learning
+BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies
+Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?
