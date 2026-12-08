@@ -6378,3 +6378,49 @@ SetCon: Setup-Conditioned IMU-Language Learning from 3D Human Motion
 Revisiting SPIR-Based PSI: A Computational Perspective
 PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News
 JELLO: Learning to Loop Diffusion Transformers for Reward Alignment
+Lunar aqueous activity revealed by magnetite veinlets in Chang’e-6 soil
+Constraining the Distribution and Evolution of Surface Rock Populations Across the Lunar Maria
+Constraining the Distribution and Evolution of Surface Rock Populations Across the Lunar Maria
+Beaver Creek Structure—A probable Late Cretaceous marine impact crater in the Cretaceous Western Interior Seaway, northeastern Colorado
+Unified Continuous Diffusion for Multimodal Modeling
+GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots
+DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?
+WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild
+Knowledge Circuits for Knowledge Manipulation in Large Language Models
+Three Types of Cost-Aware LLM Routing
+LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction
+Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages
+Scaling Enables Generalist Brain MRI Foundation Models
+WorldBind: Explicit Correspondence Makes 4D Composition Easy
+VSurf: Feed-forward Visual Surface Learning with Structured Scene States
+MiniMax-M4: Scaling Model Intelligence Under Compute Constraints
+The Illusion of Success: Why Valid Demonstrations Break Visuomotor Policies
+MIRAGE: Unlocking Proactive Video Understanding from Image Streams
+AOPSI: Assisted On-Policy Self-Improvement for World Action Models
+JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control
+What Learned KV-Cache Compensation Actually Repairs
+WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling
+Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?
+MGraph: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating Large-Scale LLM Training
+DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?
+Inspiration Sliders: Exploring Inspiration with Training-Free Image Editing
+TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs
+Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning
+RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning
+What Do Converging Representations Share? A Channel-Theoretic Content Decomposition of Cross-Modal Alignment
+Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own
+Proximal Actor-Critic
+MemCWM: Memory for Revisits in Code World Models
+CHARM: Compressible Hilbert Order Autoregressive Model for Image Generation
+Wav2Nano: A 157 KB Distilled Speech Model for On-Device Vocal Affect Estimation
+Wizmos: Parameterized Word Gizmos for Multimodal Image Attribute Control
+Constant-Storage Procedural Neural Synthesis via Complex Quadratic Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation
+Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4
+UniWAVE: Unifying World as Video for Embodied Intelligence
+SynOphsis: Unified Ophthalmic Image and Volume Generation Across Modalities and Dimensions
+Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models
+Drawing What Multimodal Models See Reveals What They Miss
+Is AI Interpretability Out of Control? Mapping and Auditing Methodological Risks
+How Should We Rerank Multi-Constraint Video Search? Whole-Query Judgments, Frames, and Their Cost
+Fault Limits of Key-Bound Masked Publication for ML-DSA-44: Cross-ISA Counterexamples, Key Recovery, and a Hardened Release Decision
+PaperAvocado: Text-to-SVG Generation for Academic Illustrations
