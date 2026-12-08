@@ -6346,3 +6346,35 @@ Motion-Language Alignment Without Paired Motion-Text Supervision
 One2multi Learning
 BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies
 Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?
+(203) Pompeja: Constraining a non-convex shape model, size, and bulk density to support the interpretation of its spectral variability
+Minimum observations for accurate exoplanetary mass estimation with radial velocity analysis (MINERVA)
+Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming
+Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds
+Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots
+UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes
+ManyUp: Multi-View Any Feature Upsampling
+VerticalExploit: Will Agents Exploit to Finish the Job?
+ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer
+Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation
+ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction
+Nanolize Code with Agents
+CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting
+Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection
+Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists
+Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds
+RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?
+LoopMax: Aggressive Speculative Decoding for Looped Transformers
+VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image
+ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration
+Structuring Robotic Harnesses Through Adversarial and Collaborative Play
+Omni-H3-Image: Constrained Foundation Priors Usher in a New Era of All-in-One Blind Image Restoration
+Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons
+LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents
+CarryQ: Temporal Error Compensation for Robot Action Tokenization
+StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Adaptive Latent Reasoning in Language Models
+SpaDAG: Planning and Learning with Checkable Task Graphs for Spatial Reasoning
+MoTIF: Motion, Trajectory, and Identity Factorization for Multi-Subject Video Generation
+SetCon: Setup-Conditioned IMU-Language Learning from 3D Human Motion
+Revisiting SPIR-Based PSI: A Computational Perspective
+PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News
+JELLO: Learning to Loop Diffusion Transformers for Reward Alignment
