@@ -6424,3 +6424,43 @@ Is AI Interpretability Out of Control? Mapping and Auditing Methodological Risks
 How Should We Rerank Multi-Constraint Video Search? Whole-Query Judgments, Frames, and Their Cost
 Fault Limits of Key-Bound Masked Publication for ML-DSA-44: Cross-ISA Counterexamples, Key Recovery, and a Hardened Release Decision
 PaperAvocado: Text-to-SVG Generation for Academic Illustrations
+Sleep timing is associated with lunar gravity
+Zinc isotopic similarity between the Earth and Moon: Implications for giant impact models
+Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model
+Code Any Shape: Feedforward 3D Program Generation from a Single Image
+ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training
+RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research
+MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion
+EdenLive: Real-Time Generative Rendering from Any Visual Reference
+WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On
+Quantization Everywhere with Rotated Fourier Surrogate
+DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data
+PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction
+ReViSE: From Expert Intervention to Corrective Visual Supervision for Iterative Policy Improvement
+OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents
+StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation
+DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer
+What Memory Do World Models Need?
+LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation
+AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent
+RiboLoop: A parameter-efficient and interpretable RNA foundation Model
+Be Precise: Enriching Pretrained Generators with Structured Attribute Control
+JanusWorld: Your World Generator is Also a World Memorizer
+MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment
+HarnessTax: How Much Does the Harness Matter for Coding Agents?
+Q-Filtered Decoding: Tuning LLMs While Retaining Their Strengths
+Improving Hybrid Attention for Efficient Autoregressive Video Generation
+Fuxi: Conflict-Aware Tri-Level Coordination for Unified Multimodal Understanding and Generation
+First-to-Repeat Sampling (F2R): Adaptive Majority Voting at a Fraction of the Cost
+GauBlend: Dynamic Gaussian Blending Bases via One-Step Diffusion for One-Shot Animatable Head Avatars
+FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control
+Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis
+Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models
+AmodalMate: Amodal 3D Completion for Assembly via Mating-Guided Interface Repair
+FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation
+Armil: Verifiable Recursive Self-Improvement of AI Infrastructure
+ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting
+Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models
+Objects Have Consequences: Effect-Aware Image Layered Decomposition for Object Removal and Insertion
+UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation
+SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi
