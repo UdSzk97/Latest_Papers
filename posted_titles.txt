@@ -6493,3 +6493,51 @@ MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices
 One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens
 A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning
 GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing
+HD 210058 b and BD+37 4838 b: A precessing eccentric hot Jupiter and a misaligned substellar companion around two A-type stars
+Observational evidence of the Gaia–Enceladus–Sausage merger’s influence on the opposite side of the Galactic center
+Two‐dimensional shape analysis of Bennu samples and boulders
+PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?
+Coding2Anything
+CausalViT: A Native Causal Vision Encoder at Million-Token Scale
+WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales
+OpticsLab: Can LLM Agents Run Laboratory Experiments?
+TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images
+SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale
+Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications
+ClickWise: From Target Presence to Actionability in GUI Grounding
+CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction
+DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion
+Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents
+MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents
+Exploring Visual Representations for World-Action Models
+Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation
+Bind-and-Reconstruct Post-Training for VLA In-Context Learning
+The Erasure Index: Your Model Still Remembers What It Unlearned
+Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work
+MaskWM: Object-Centric World Modeling via Mask-Derived Geometry
+Training at Long Context via an Adaptive-Size Refreshable Memory
+MiniMax Code: Harness Engineering for Agent Efficiency
+Interactive Monitoring: Can Questioning Mitigate Misbehavior?
+Code2LiveDeck: Agentic Generation of Dynamic Presentations
+RobotDLSS: Sim-to-Real Rendering from Reference Images
+Effective Lead Time and Decomposition Leakage in Data-Driven Forecasts of Solar Activity Indices
+MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving
+A^2-R1: Aesthetics Censorship Circumvention via Reinforcement Learning
+MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design
+LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training
+Learning to Reason over Long-Horizon Personal Visual Data
+Learning to Write Contextualized Visual Memories for Personal AI Agents
+Learning Variable Length Visual Tokens for Efficient Vision Language Models
+ReCAST: Long-Horizon Multi-Turn Image Editing via Sequential Resampling
+FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models
+Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets
+Conformal Uncertainty Calibration for 3D Gaussian Splatting
+Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations
+Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents
+ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA
+AuthorityKV: Preventing Authority Reversals in KV-Cache Compression
+WaDi: Weight Direction-aware Distillation for Few-step Visual Generation
+Reading and Writing: Testing Natural Language as a Causal Channel for Refusal
+StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory
+How Predictable Is Expert Routing in MoE Models?
+Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back
