@@ -6464,3 +6464,32 @@ Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Model
 Objects Have Consequences: Effect-Aware Image Layered Decomposition for Object Removal and Insertion
 UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation
 SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi
+Orbital forcing partly controls mercury signatures in sedimentary rocks: evidence from the Belemnite Marls, Lower Jurassic, Wessex Basin, UK
+Reduced Amplitude Bias of the Indian Ocean Dipole in Eddy‐Resolving Models
+Reduced Amplitude Bias of the Indian Ocean Dipole in Eddy‐Resolving Models
+Surface graben geometry constrains deep magma transport beneath Cerberus Fossae, Mars
+Determination of asteroid sizes and volumes from flyby imaging
+Mounds of the Hypanis fan system, Mars: Insights on their possible volcanic origins
+Quantitative constraints on the origin of Jupiter's mid-infrared polar hot spot
+Compositional mapping of Saturn’s mid-sized icy moon Dione
+Mining the time axis with TRON – IV. MeerKAT detects a radio burst from a nearby M dwarf
+Origin of Earth’s volatiles from mercury isotopes in Ryugu and Bennu
+A direct–indirect homotopic approach for fuel-optimal low-thrust DRO-to-NRHO transfer in cislunar space
+ECOS: Exploration-Calibrated On-Policy Self-Distillation
+Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps
+Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation
+Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions
+A Simple World Action Model
+Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation
+VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments
+Learning at and Beyond the Competence Boundary for On-Policy Post-Training
+Off-Policy Hindsight Distillation
+Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving
+Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation
+AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents
+Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3
+DoZero: Tiny Portuguese Embedding Models Trained from Scratch
+MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices
+One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens
+A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning
+GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing
