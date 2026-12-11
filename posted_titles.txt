@@ -6557,3 +6557,43 @@ Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Co
 C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions
 VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models
 FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions
+Impacts of planetary rotation and winds on the distribution and escape of the Martian hydrogen corona
+Identifying deformed exoplanets with JWST and Ariel: A target selection metric for phase curve observations
+A dedicated survey of fast-rotating near-Earth asteroids with the Two-meter Twin Telescope
+Mutual impedance probes as a new tool for ion diagnostics in planetary exploration
+The Atmospheric Effects of Local Dust Storms Observed on Mars
+A Quantitative Similarity Evaluation and Intelligent Classification System for Lunar Regolith Simulants Based on Multi‐Dimensional Feature Fusion
+Quantifying Geomorphological Evidence of Aqueous Minerals on Mars Using Deep Learning
+Polyphosphates in samples from asteroid Bennu
+Comparison and characterization of the bacterial microbiota of wild <i>Pecari tajacu</i> and <i>Didelphis marsupialis</i> from the rainforest
+Understanding and Harnessing Latent Knowledge in Large Foundation Models
+3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications
+JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models
+Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement
+Can Coding Agents Build Search Engines?
+MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos
+Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval
+Code as Pixels: Language Model Programs for Better Image Diffusion
+Edit What Matters: Context-Aware Sparse Inference for Visual Editing
+Agentic Video Motion Editing with Point Tracks
+StruC: Structured SVG Generation via Contour Latent Flow
+KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning
+Real-Time VLAs with World Model Foresight
+Casual Exo2Ego: From Third-Person Recordings to First-Person Videos
+VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing
+Planopolis: From a Single Layout to a Realistic 3D Urban World
+DONK: Multiplayer World Models with Generative World State
+TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation
+CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping
+B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents
+When Gates Block Context: Faint Visual Inputs in Multimodal Models
+GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews
+Unlocking Compositional Visual Generation via Reinforcement Learning
+EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices
+GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits
+Flow Model Post-Training as Representation Distribution Matching
+Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions
+Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images
+Steer-S1: Scaling World-Action Models via Steerability Pretraining
+JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces
+Proof or Hack? Hacks are Contagious, Intelligence is Less So
