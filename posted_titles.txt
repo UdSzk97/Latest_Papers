@@ -6541,3 +6541,19 @@ Reading and Writing: Testing Natural Language as a Causal Channel for Refusal
 StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory
 How Predictable Is Expert Routing in MoE Models?
 Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back
+Efficient CO production by micrometeoroid impacts on Saturn’s rings
+Archival photometry and long-slit spectroscopy of the CO<math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="inline" id="d1e1841" altimg="si19.svg" class="math"><msup><mrow></mrow><mrow><mo>+</mo></mrow></msup></math>-rich comet C/2016 R2 (PANSTARRS)
+A martian meteorite that formed ≳4.1 billion years ago samples Mars’ early crust and mantle
+Object Anchor:Scaling Instance-Centric Generative Video Rendering
+MobileRUA: An Agent Framework for Household Mobile Manipulation
+4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution
+Into the Continuum: Efficient Semi-Continuous Diffusion LLMs
+Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors
+PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent
+Perdura: The Model Decides, the Runtime Keeps State
+Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation
+H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection
+Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast
+C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions
+VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models
+FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions
