@@ -6597,3 +6597,12 @@ Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucina
 Steer-S1: Scaling World-Action Models via Steerability Pretraining
 JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces
 Proof or Hack? Hacks are Contagious, Intelligence is Less So
+Mercury isotope constraints on the role of volcanism during the Cambrian Explosion
+Statistical Relations Between Lunar ENAs and Solar Wind Conditions: 15 Years of IBEX Observations
+Statistical Relations Between Lunar ENAs and Solar Wind Conditions: 15 Years of IBEX Observations
+EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization
+Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead
+Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation
+How to Train a Frontier LLM-based ASR Model
+Preserving Task Principles in Recursive Self-Play
+OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling
