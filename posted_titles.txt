@@ -6610,3 +6610,4 @@ The Influence of Climate on Basaltic Clast Morphometry as an Indicator of Martia
 Assessing the Constraints of Biogeochemical Models Applied to Mars
 A multi-instrument investigation of a low-temperature, CO<sub>2</sub>-rich geyser: Crystal Geyser, Utah, USA: implications for Mars geobiology
 Little crater, big shock: Shatter cones from the Main Crater at Kaali, Estonia
+Remote Sensing, Vol. 18, Pages 4315: Unmanned Aerial Vehicle Multispectral Imagery and Machine Learning Reveal Seasonal Dynamics and Salt Marsh Decline in Vegetated Coastal Habitats
