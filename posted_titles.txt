@@ -6611,3 +6611,32 @@ Assessing the Constraints of Biogeochemical Models Applied to Mars
 A multi-instrument investigation of a low-temperature, CO<sub>2</sub>-rich geyser: Crystal Geyser, Utah, USA: implications for Mars geobiology
 Little crater, big shock: Shatter cones from the Main Crater at Kaali, Estonia
 Remote Sensing, Vol. 18, Pages 4315: Unmanned Aerial Vehicle Multispectral Imagery and Machine Learning Reveal Seasonal Dynamics and Salt Marsh Decline in Vegetated Coastal Habitats
+LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence
+From My Robot to Yours: Turning Local Experience into Transferable Robot Skills
+Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces
+Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners
+Action-Conditioned Video World Model as a Generalist Robotic Data Platform
+SuperArt: Articulated Object Decomposition with Consistent Superquadrics
+StreamJIT: Duplex inference for Timely Proactive Video Interaction
+RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement
+CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information
+Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model
+WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models
+Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents
+ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation
+SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow
+Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion
+Harnessing Intact Semantic Representation for Discrete Visual Generation
+Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines
+LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems
+Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps
+AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization
+X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents
+Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice
+MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation
+Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams
+Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding
+SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions
+VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents
+TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection
+From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking
