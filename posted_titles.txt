@@ -6674,3 +6674,23 @@ Hierarchical Reinforcement Learning with Temporally-extended Latent Action World
 RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales
 CG-DIS: Confidence-Gated Dynamic Inference for Energy-Efficient Large Language Models on Consumer Laptops
 MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models
+Nitrogen incorporation and identification of potential biosignatures in terrestrial altered volcanic rocks as Mars analogs
+Low‐Temperature Carbonation and Silicification of Ultramafic Rocks in Jezero Crater's Eastern Margin Unit
+Solar EUV Effects on Venusian Heavy Ion Transport and Escape
+The Impact of Thermal Neutron Scattering and Temperature Variations on Martian Water Content Estimates With Dynamic Albedo of Neutrons
+Energy-dependent spot size and mineral mixing in micro-focused XRF spectra: Fe-phosphates and Fe-sulfides in Jezero crater, Mars
+Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy
+HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds
+LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence
+ArtRL: Adaptively Rewriting Tasks Online for Agentic RL
+SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks
+Dual Stream Visual Perception for High-Frame-Rate Video Understanding
+Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation
+Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions
+Continual Facial Deepfake Detection Using Relative Representations
+SciSchema.org: A Multidisciplinary Collection of Schemas for Structured Scientific Process Descriptions
+ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling
+Direct Text-Driven Humanoid Control as Motion Diffusion
+OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport
+HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?
+Auditing Rank-Based Evaluation with Finite Reference Banks
