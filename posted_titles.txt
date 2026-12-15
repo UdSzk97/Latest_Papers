@@ -6640,3 +6640,37 @@ SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisio
 VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents
 TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection
 From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking
+A more elongated and cohesive structure of asteroid Toutatis revealed by the Chang’e-2 flyby
+Archival photometry and long-slit spectroscopy of the CO<math xmlns:mml="http://www.w3.org/1998/Math/MathML" altimg="si19.svg" display="inline" id="d1e1835" class="math"><msup><mrow></mrow><mrow><mo>+</mo></mrow></msup></math>-rich comet C/2016 R2 (PANSTARRS)
+Petrogenetic insights from NWA 13859: Implications for lunar anorthositic crust formation and serial magmatism
+Forced regression in Jezero paleolake (Mars), recorded by downstepping deltaic geometries observed by the <em>Perseverance</em> rover
+An asteroidal grand tour from the Emirates
+The birth and rebirth of planetary systems
+Life as an anomaly against a systemic abiotic baseline
+OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics
+ArcheOne-3D: Grounding Any 3D Object in the Wild
+OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems
+NexTron: Next-Generation Training Engine for Frontier Models
+AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models
+SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis
+Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models
+BiSeek: Repurposing Generative Video--Language Models for Fine-Grained Perception
+LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity
+PhysHow: Grounding Procedural Knowledge into Physical Experience
+EraseAnything: A Unified Video Eraser for Objects and Overlays
+Flux Learns to Write
+MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing
+Thanks for Failing: Better Test-Time Search from Wrong Attempts
+CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks
+ScaleMore: Scaling Object Motion Representations for Robotic Manipulation
+Self-Shot In-Context Learning for Robot-Use Agents
+Valen-Decision-1.5 Technical Report
+PreMortem: Predicting the Payoff of Agentic Code Changes
+Irodori-TTS v5 Technical Report
+Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data
+CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications
+Normal Is Relative: Time-Series Anomaly Detection as In-Context Comparison
+Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models
+RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales
+CG-DIS: Confidence-Gated Dynamic Inference for Energy-Efficient Large Language Models on Consumer Laptops
+MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models
