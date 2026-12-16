@@ -6735,3 +6735,13 @@ No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inferen
 EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models
 Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models
 CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights
+Obliquity-paced selective preservation during a low-eccentricity interval (1.7–1.0 Ma) explains decameter-scale radar periodicity in the Martian north polar layered deposits
+Examining the forcing of transient eddy signatures in brightness temperature in the Ensemble Mars Atmosphere Reanalysis System (EMARS) for Mars years 33–36
+‘Alien’s-eye view’ of Earth could be used to find other habitable planets
+The moon’s errant thief
+Spectral observations of Earth as a habitable exoplanet analogue
+Theta: A Foundation Model of Neural Networks
+Estimating LLM Serving Latency Near and Beyond the Training Data
+SkillRefiner: Offline Skill Refinement from Historical Agent Traces
+State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning
+WildTrack3D: Metric 3D Tracking in the Wild
