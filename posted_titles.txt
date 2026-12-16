@@ -6713,3 +6713,25 @@ Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation
 Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling
 Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video
 I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens
+Estimations for strong and weak hot Jupiter magnetism
+X-ray polarimetry of a magnetar in the aftermath of an anti-glitch
+Finding scientific opportunities for artificial intelligence
+Hierarchical Policy Learning for Dexterous Manipulation: Status and Future
+Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models
+TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding
+Connecting the Dots: Turning Video Collections into Illustrated Learning Reports
+From States to Transitions: Revisiting Representation Alignment in World-Action Models
+AstroWM: Recursive World Modeling for Astronomical Transient Forecasting
+Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything
+Poisson-Kernel Attention Initialization for Sparse MoE Pretraining
+More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows
+CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers
+Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory
+UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body
+AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots
+Fish Audio Automatic Turn Detection Technical Report
+Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap
+No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference
+EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models
+Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models
+CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights
