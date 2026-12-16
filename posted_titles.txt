@@ -6694,3 +6694,22 @@ Direct Text-Driven Humanoid Control as Motion Diffusion
 OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport
 HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?
 Auditing Rank-Based Evaluation with Finite Reference Banks
+The Impact of Magnetospheric Currents on Jovian Magnetic Field Reconstruction
+Accelerated Electrons in the Martian Magnetotail: Occurrence Rates, Statistical Distributions, and Resulting Impact Ionization Rates on the Nightside Ionosphere
+Accelerated Electrons in the Martian Magnetotail: Occurrence Rates, Statistical Distributions, and Resulting Impact Ionization Rates on the Nightside Ionosphere
+Sulfides in samples from asteroid Bennu indicate heterogeneous aqueous alteration
+Hummocky, angular, and mottled stones from asteroid (101955) Bennu: Records of variable fluid–rock interactions on an asteroid parent body
+Characteristics of the cosmic spherule flux preserved and recovered on Earth's surface
+The last Galactic firework: timing the last significant merger and its starburst with stars, globular clusters, and ωCentauri
+The Martian polar-night ionosphere: persistence under continuous EUV shadow
+Characterization of B-type stars in four young Galactic open clusters – II. Photometric variability with TESS and identification of pulsating stars
+Hydrogen cyanide volatile in comet 3I/ATLAS
+InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry
+AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue
+Just-in-Time Worlds: An Agentic World Model That Grows Where You Go
+360°-JEPA: Latent Prediction Is All You Need
+Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation
+Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation
+Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling
+Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video
+I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens
