@@ -6745,3 +6745,7 @@ Estimating LLM Serving Latency Near and Beyond the Training Data
 SkillRefiner: Offline Skill Refinement from Historical Agent Traces
 State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning
 WildTrack3D: Metric 3D Tracking in the Wild
+Light from a lonely planet hints at a trio of exomoons
+Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies
+Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models
+Concession Aversion: Why Skeptical Language Model Personas Reject True Claims
