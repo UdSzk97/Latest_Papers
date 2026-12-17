@@ -6749,3 +6749,34 @@ Light from a lonely planet hints at a trio of exomoons
 Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies
 Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models
 Concession Aversion: Why Skeptical Language Model Personas Reject True Claims
+Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI
+What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction
+Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation
+Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation
+Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses
+AuraWorld: An Agent Harness for Self-Evolving Code to World
+Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space
+BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization
+VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation
+What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models
+Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?
+Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing
+DeFormer: Latent-Based Music Source Separation Beyond Four Stems
+Grounding Dexterous World Action Models in Physical Representations
+Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction
+Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation
+Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure
+Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis
+PLAMI: Efficient Robot Agents for Long-Horizon Manipulation
+JevAgent: Bringing Decision Models into Agent Systems
+PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering
+Implicit Neural Tokenizers
+NanoRelive: Interactive Video Replay in Real Time
+Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases
+NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses
+Cardea: Learning How Much Robot Policies Should Rely on Imagination
+Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration
+Joint Hiddenness in Risk-Weighted Compute Permit Enforcement
+Residual Ordered Action Tokenization
+Online Context Distillation: Learning from a Single Forward Pass
+WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search
