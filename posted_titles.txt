@@ -6780,3 +6780,19 @@ Joint Hiddenness in Risk-Weighted Compute Permit Enforcement
 Residual Ordered Action Tokenization
 Online Context Distillation: Learning from a Single Forward Pass
 WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search
+A Physically Constrained Framework for Radar Detection of Subsurface Cavities: Insights From a Ground‐Truth Erosional Analog in Kashgar, China
+Spectral detectability of carbonatite volcanism on Venus: Implications for future missions
+This Moon rock could be long-sought piece of lunar mantle
+Rock diversity revealed by pinpoint landing: Japan’s first lunar lander uncovers mantle-crust evolution at Mare Nectaris
+Apriel Agent Preview: Efficient Post-Training for Enterprise Agents
+RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams
+Magnitude-preserving Discriminators Enable Efficient GANs
+Evaluating AI Agents on Open-Ended Computer Architecture Design
+Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles
+Fast Weight External Memory
+Memory Enables Continual Improvement of Biomedical AI Agents
+OmniStage: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry
+Tensor Restriction and Next-Token Response in Power Law Graph Attention
+PMM: Physicalizing the Motion Manifold through Supervised Tracking
+AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels
+SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization
