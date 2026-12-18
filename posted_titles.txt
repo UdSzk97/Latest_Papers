@@ -6796,3 +6796,59 @@ Tensor Restriction and Next-Token Response in Power Law Graph Attention
 PMM: Physicalizing the Motion Manifold through Supervised Tracking
 AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels
 SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization
+A comparative analysis of the presence of haze in sub-Neptunes observed with JWST
+Thermal emission spectroscopy of the ultra-hot Jupiter HAT-P-70b: NIRPS constraints on its refractory and volatile content
+Detection of a hot <sup>4</sup>He population in Venus’ extended exosphere inferred from ion cyclotron wave analysis
+Moisture availability as a key factor for terrestrial weathering processes of equilibrated ordinary chondrites from the Atacama Desert, Chile
+Remote Sensing, Vol. 18, Pages 4403: Satellite-Observed Multi-Temporal Variability of Dissolved Inorganic Nitrogen in a Highly Turbid Continental Shelf Sea
+AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks
+WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence
+ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices
+COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks
+Recurva: Explicit Recursive Self-Improvement via Nested Loops
+PEAR-Go: Learning to Use Robots Efficiently
+ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments
+Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction
+AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?
+RoboForcing: Streaming Action-Conditioned World Models across Embodiments
+ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models
+SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos
+Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models
+DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising
+StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching
+Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring
+UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing
+Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction
+ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree
+EMCoP: Efficient Multi-Task Cooperative Perception
+In-Context Learning as a Rehearsal of Recovery for Depth Pruning
+Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs
+REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling
+Generative Verification of Evolving Code States for Early Feedback and RL Rewards
+DashWorld: Benchmarking Visual World Modeling on Dashboards
+Ageval: Composable and Durable Framework for Evaluating Long-Running Agents
+Rethinking Exploration in Online RL with Diffusion-Based Robot Policies
+Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators
+A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models
+OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation
+Joint Discrete Diffusion
+What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models
+Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair
+WoodCrafter: Functional Design of Wooden Assemblies through Joinery and Physical Reasoning
+Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation
+PhyState: From RGB to Physics-Grounded 4D Latent World Models
+ULoC: A Sparse Foundation Model for the Unified Ladder of Causation
+Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation
+Geometric Decomposition of Reasoning Logic in Latent Spaces
+Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden
+PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview
+A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth
+Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It
+Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents
+LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation
+FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation
+AMoMo: The Future as a Query for World Motion Models
+Dataset as Policy: Generalizing Dexterity through Agentic Composition
+DECIDE Benchmark: Decision Evaluation in Calls
+Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search
+SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies
