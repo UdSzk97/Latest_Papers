@@ -6852,3 +6852,13 @@ Dataset as Policy: Generalizing Dexterity through Agentic Composition
 DECIDE Benchmark: Decision Evaluation in Calls
 Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search
 SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies
+Newly Identified and Youngest Large Shield Volcano in the Western Oceanus Procellarum Region of the Moon
+Autonomous Aerosol Optical Depth Retrieval With MEDA/TIRS at Jezero Crater, Mars: Climatology, Diurnal Variability and Dust Storm Detection
+Intrusive Magmatism at Isidis Planitia Revealed by Interior Structure and Surface Features
+FEAL: The First Exam for Agentic Laboratories
+Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis
+Benchmarking Embodied Fluid Intelligence
+DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies
+Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning
+BSM Atlas: Forces and Matter Beyond the Standard Model
+Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety
