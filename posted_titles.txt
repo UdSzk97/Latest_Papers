@@ -6867,3 +6867,5 @@ Existence and Detectability of Asteroid Psyche's Magnetosphere
 Existence and Detectability of Asteroid Psyche's Magnetosphere
 Solar-wind-driven water production in lunar regolith: A reaction–diffusion model
 New Multi‐Angle THEMIS Observations Reveal Basaltic to Andesitic Volcanism in the Eridania Basin, Mars
+Erratum to “An exposed magmatic feeder system for the regional olivine unit in Nili Fossae, Mars” [EPSL 696C (2026) 120390]
+Visibility limits of the lunar crescent using the astronomical imaging technique
