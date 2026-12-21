@@ -6869,3 +6869,36 @@ Solar-wind-driven water production in lunar regolith: A reaction–diffusion mod
 New Multi‐Angle THEMIS Observations Reveal Basaltic to Andesitic Volcanism in the Eridania Basin, Mars
 Erratum to “An exposed magmatic feeder system for the regional olivine unit in Nili Fossae, Mars” [EPSL 696C (2026) 120390]
 Visibility limits of the lunar crescent using the astronomical imaging technique
+Demystifying Thinking With Images
+Delta3R: Delta Memory for Streaming 3D Reconstruction
+Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents
+Can Video Generation Models Really Learn to Reason?
+TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents
+Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training
+PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?
+WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention
+Native-RUA: Learning to Use Robots Beyond Action Policies
+PITA: Unified Multimodal Flow Modeling in Raw Pixel Space
+LQ-Molecule: Modeling all-atom biomolecular dynamics
+vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture
+Can Weight-Space Programming Replace GRPO for LLM Post-Training?
+CoTWatch: Activation Oracles as Chain-of-Thought Monitors
+Privacy-Preserving Video Understanding with Small Vision-Language Models
+ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation
+Cloning Atari Worlds: Learning Games in the Weights
+SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models
+Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings
+Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging
+Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents
+WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents
+jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities
+GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors
+RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking
+Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models
+SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions
+Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation
+ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback
+Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support
+TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection
+Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models
+CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication
