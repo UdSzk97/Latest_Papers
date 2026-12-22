@@ -6902,3 +6902,8 @@ Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support
 TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection
 Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models
 CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication
+CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery
+Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models
+Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion
+Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning
+Waifu2D: We Animate Illustrations For You
