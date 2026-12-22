@@ -6907,3 +6907,45 @@ Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Om
 Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion
 Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning
 Waifu2D: We Animate Illustrations For You
+Physics-constrained neural network for non-convex asteroid shape inversion from light curves
+Self-Managing Agent Teams Achieve Collective Intelligence
+Ichnia: From General to Medical Deep Research
+Keep Moving, Robot
+Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality
+CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation
+LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans
+SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation
+Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges
+MiaodaBench: Benchmarking End-to-End Application Construction
+Intellect-4
+RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories
+ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?
+Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents
+Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data
+SyncStream: Implicit Two-View Video Streaming
+Measuring progress in embodied AI for autonomous scientific experimentation
+Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators
+SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing
+UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders
+Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation
+StateFlow: Modeling Out-of-Sight State Evolution of Video World Model
+From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses
+GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation
+Reframing GUI Grounding as Intent-Level Object Detection
+Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation
+Clicking the Past: When Screen History Misdirects Computer-Use Agents
+DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing
+From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift
+LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework
+Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity
+Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding
+Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation
+Large language models tailor political information to users' stated and inferred beliefs
+Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering
+DragAV: Motion-Controllable Joint Audio-Video Generation
+ANCHOR Your Data: Grounded Synthetic Supervision with Unique Support for End-to-End Retrieval-Augmented Generation
+ITDRBench: An Agent in a China Shop
+Don't Restart the Loop: Carrying State in Looped Diffusion Language Models
+OmegaLoop: Towards Scalable Deep Looping in Language Models
+Where Thought Meets the World: Anatomy of Embodied Agent Harnesses
+The Evidence Is Not in the Pixels: Code-Rendered AI Video and the Limits of Artifact-Based Detection and Labeling
