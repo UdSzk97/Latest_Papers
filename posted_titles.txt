@@ -6949,3 +6949,9 @@ Don't Restart the Loop: Carrying State in Looped Diffusion Language Models
 OmegaLoop: Towards Scalable Deep Looping in Language Models
 Where Thought Meets the World: Anatomy of Embodied Agent Harnesses
 The Evidence Is Not in the Pixels: Code-Rendered AI Video and the Limits of Artifact-Based Detection and Labeling
+MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction
+Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots
+When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space
+States Before Pixels: Large-scale Text-to-Video Generation in Representation Space
+RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering
+AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles
