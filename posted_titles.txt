@@ -6955,3 +6955,52 @@ When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight S
 States Before Pixels: Large-scale Text-to-Video Generation in Representation Space
 RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering
 AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles
+Juno Observations of Mass and Magnetic Flux Transport in Jupiter's Magnetodisc
+Effects of Europa's Atmospheric Asymmetry on Its Plasma Interaction: Insights From Galileo E4 and E15 Flyby Simulations
+Juno Observations of Mass and Magnetic Flux Transport in Jupiter's Magnetodisc
+Effects of Europa's Atmospheric Asymmetry on Its Plasma Interaction: Insights From Galileo E4 and E15 Flyby Simulations
+Singular clouds in Mars southern hemisphere around solstice and aphelion season
+Electrostatic discharge during Martian dust events as a potential source of organic carbon
+WorkX: A Privacy-first and Cost-efficient AI Assistant
+Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE
+Looping Can Improve LLM Self-Assessment
+BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout
+AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation
+RwR: Reconstructing High-Resolution Features without Reconstruction Loss
+AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning
+VOVR: Effective Vision-Only Video Restoration
+Scene-to-Scene Translation in 3D with Video Generative Priors
+ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies
+Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?
+Exploiting Complementary Item Information for Generative Recommendation
+Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation
+Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards
+Understanding the "Recursive" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization
+Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?
+Contrastive Self-Distillation from User Feedback
+Mira-Action: Canonical Visual Action Maps for Robotic World Models
+PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?
+RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory
+Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning
+Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing
+EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations
+VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers
+A Gated MLP Is a Mixture of Rank-1 Experts
+VoxWM: A Self-Evolving Voxel World Model
+Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support
+Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction
+RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents
+Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment
+Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels
+Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents
+MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning
+VAgentX: Unifying Video Agent Capabilities and Evaluation
+Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution
+WAMology: What Matters in World Action Modeling
+SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation
+NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient
+When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation
+THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules
+ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels
+Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics
+Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents
