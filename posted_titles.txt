@@ -7004,3 +7004,8 @@ THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games 
 ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels
 Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics
 Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents
+LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation
+Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes
+Imagining: Text-Only Training for Streaming Omni-Modal Interaction
+Understanding Active Perception in MLLM-Based Robot Policies
+Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning
