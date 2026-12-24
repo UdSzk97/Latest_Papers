@@ -7009,3 +7009,45 @@ Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandbox
 Imagining: Text-Only Training for Streaming Omni-Modal Interaction
 Understanding Active Perception in MLLM-Based Robot Policies
 Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning
+Phase equilibria and the eruption temperatures of lavas on Io
+Evidence of recent warm-based glaciation and meltwater drainage from eskers at Deuteronilus Mensae, Mars
+TFAW survey – III. EPIC 212700926, a co-orbital candidate system from K2
+Observational uncertainty and horseshoe dynamics of the near-Earth asteroid 2018 PK21
+Stellar-field-driven induction heating unlikely to cause significant heating in giant exoplanets
+A LEAKAGE-FREE YOLO FRAMEWORK FOR MARTIAN DUST STORM DETECTION USING MULTI-MISSION ORBITAL IMAGERY AND THE MDAD CATALOG
+Remote Sensing, Vol. 19, Pages 40: Improved Positional Encoding and Small-Object Enhancement for Lunar Crater Detection Based on YOLO11n
+WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?
+Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents
+Parallelizing Flows for One-Pass Action Generation
+Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning
+Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence
+EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works
+Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation
+WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model
+Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization
+See2Work: Benchmarking Working Agents in Realistic Visual Workspaces
+ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS
+Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training
+JevBot: Embodied Decision Models as Efficient Robot-Use Agents
+SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow
+Memor: Scaling Flexible Memory Decoding for Spatial Intelligence
+Memory as Program: Should Agents Run Their Experience Instead of Rereading It?
+Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs
+Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling
+SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation
+Roll-JEPA: Compressing the World Without Losing Control
+Gated and Higher-Rank Delta Learning
+ALBUM: Asset Localization By Unified Matching
+DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction
+Neural Cellular Automata for Combinatorial Optimization
+OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild
+What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026
+Meta-Learning Adaptations for Pretrained Language Models
+What Attention Attends to in Hyperbolic PDE Operator Learning with PITT
+The Geometry of Action-Induced Change in World Models
+B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems
+Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer
+The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions
+The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian
+Session Master Kit: Running a Long-Lived Autonomous Loop
+Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset
