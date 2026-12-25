@@ -7051,3 +7051,6 @@ The Economic and Financial Foundational Ontology: From Economic Claims to Warran
 The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian
 Session Master Kit: Running a Long-Lived Autonomous Loop
 Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset
+DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts
+Omni-Agent: Harnessing Agents for Any Modality
+WorldVerse: Any Views To Compose, One World To Traverse
