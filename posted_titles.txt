@@ -7093,3 +7093,4 @@ Knowledge Distillation as Conditional Generation
 Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices
 World2Code: Rethinking the Role of Video Diffusion in Code World Models
 R^2: Geometric Regressors Are Effective Point Cloud Registration Learners
+PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models
