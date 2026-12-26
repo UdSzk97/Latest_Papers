@@ -7094,3 +7094,6 @@ Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI
 World2Code: Rethinking the Role of Video Diffusion in Code World Models
 R^2: Geometric Regressors Are Effective Point Cloud Registration Learners
 PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models
+Earth’s detectability with the gravitational microlensing technique based on the Gaia DR3 catalogue
+Global N-body simulations of circumbinary planet formation around Kepler-16 and -34 analogues II: exploring the planetesimal accretion scenario
+Backward orbital evolution of 2P/Encke with a thermophysically constrained non-gravitational-acceleration model
