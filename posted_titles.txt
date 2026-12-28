@@ -7106,3 +7106,33 @@ Chemical Reduction Analysis of HCN in the Martian Atmosphere
 Surface Properties of Almagre Deposits in Deception Island Eruptive Material: A Window to the Red Planet
 Remote Sensing, Vol. 19, Pages 83: ICD-YOLO: A Lightweight and Efficient Remote Sensing Object Detection Method for Impact Crater Detection
 Comparison of Venus albedo between 283 and 365 nm as seen by Akatsuki’s Ultraviolet Imager
+Reassessing ‘Monogenetic’ Volcanism on Mars: Evidence From a Fissure‐Fed System in Tharsis
+Proton‐Irradiation Induced Optical Properties Modifications in the Terahertz Band of Martian Silicate Analogs
+Probing Jupiter's Io‐Related S‐Burst Radio Sources With Juno
+The Role of Magnetic Mineralogy and Domain State in Lunar Crustal Magnetism
+Probing Jupiter's Io‐Related S‐Burst Radio Sources With Juno
+The Role of Magnetic Mineralogy and Domain State in Lunar Crustal Magnetism
+Nickel partitioning and crystallographic organization of the Widmanstätten structure in an iron meteorite fragment supplied as Muonionalusta
+Petrography and Mineral Chemistry of Chondrules in the Campos Sales L5 Ordinary Chondrite: Preservation and Parent‐Body Re‐Equilibration
+Remote Sensing, Vol. 19, Pages 94: MSTAR: Mars Swin Transformer for Adaptive Super-Resolution
+One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction
+Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule
+Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent
+Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies
+NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale
+Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech
+Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback
+Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training
+Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait
+UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation
+TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models
+Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences
+Motion World Models for Robot Control
+BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests
+UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs
+Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts
+HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction
+Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS
+AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills
+MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages
+SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos
