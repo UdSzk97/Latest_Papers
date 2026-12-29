@@ -7141,3 +7141,33 @@ Improving Generalist Policies via Contrastive Flow at Test-Time
 Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents
 Code2World2Action: Code-Guided World Action Models
 Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers
+The cosmic shoreline and the fate of rocky exoplanet atmospheres
+Magnetic star–planet interaction in the young exoplanet system DS Tucanae Ab
+LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex
+Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation
+Real-Time Computer Use Agents with Asymmetric Self-Play
+FileMem: Remembering Personal Files at the Right Level of Detail
+C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration
+Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference
+Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation
+Learning Transferable Interaction Capabilities in Omni-modal LLMs
+Decision Assistants
+Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation
+Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome
+Semantic dynamics of LLM agent populations as an early warning of hidden cooperation
+Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction
+ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models
+Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance
+Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers
+OMNIVIA Technical Report
+Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents
+LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader
+TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose
+WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines
+Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs
+Social Robots and Loneliness: A Meta-Analysis
+LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation
+Trust, but Countersign: Building the Laboratory Around Pathology Agents
+CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback
+HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction
+Contextual Person Search with Extended Identity
