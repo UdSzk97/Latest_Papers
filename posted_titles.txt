@@ -7180,3 +7180,34 @@ GRAM: Geometric Relational Action Model for Robotic Manipulation
 TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models
 CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis
 PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents
+Stable strontium isotopic variability in Lonar Crater impact breccia: Implications for vapor plume dynamics
+Estimation of thermophysical properties of Lunar regolith using measurements by ChaSTE onboard Chandrayaan-3 Lander after the hop-on experiment
+Spallation and melting mechanisms during ablation of the ordinary chondrite Tamdakht and hydrated basalt
+Regolith Thickness Inversion of The Moon Integrating Ground-Based and Orbital Microwave Data
+When Agents Can Rewrite Model Weights
+HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors
+HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services
+One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering
+PixelWorld: Physically Consistent Video Generation with Pixel Programming
+LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers
+MemGist: Towards Autonomous Hybrid Memory for Large Language Models
+ChangeJEPA: Learning and Planning in the Space of Changes
+DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos
+Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving
+SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search
+FlashLVSM: A Constant-Time View-Synthesis Transformer
+PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation
+Hidden in the Picture: Can Agents Secretly Communicate Through Images?
+ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection
+Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict
+Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation
+Human-Centered Reinforcement Learning
+MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps
+SLALOM: Streaming Localization And Long-term Object Mapping from Video
+From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework
+PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps
+Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input
+Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation
+Discovering Efficient Formulas from Code World Models
+Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models
+Density of positive metric entropy in convex billiards
