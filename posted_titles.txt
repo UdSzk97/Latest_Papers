@@ -7171,3 +7171,12 @@ Trust, but Countersign: Building the Laboratory Around Pathology Agents
 CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback
 HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction
 Contextual Person Search with Extended Identity
+Filling gaps in the global atmospheric monitoring of gaseous elemental mercury
+Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement
+YiMu: Direct Your Avatar in Real Time with Versatile Control
+Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning
+Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices
+GRAM: Geometric Relational Action Model for Robotic Manipulation
+TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models
+CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis
+PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents
