@@ -7211,3 +7211,7 @@ Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation
 Discovering Efficient Formulas from Code World Models
 Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models
 Density of positive metric entropy in convex billiards
+PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models
+PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State
+GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents
+DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints
