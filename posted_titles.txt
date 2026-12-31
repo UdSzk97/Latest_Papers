@@ -7215,3 +7215,53 @@ PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal 
 PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State
 GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents
 DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints
+Altered cosmic organics as Venus’ ultraviolet absorbers
+Impact of Consecutive Charge Exchange Interactions on the Emission of Energetic Neutral Atoms From Titan’s Induced Magnetosphere
+Influence of Europa’s Interaction With Jupiter’s Magnetospheric Plasma on the Detectability of Induction Signals From Its Subsurface Ocean
+Impact of Consecutive Charge Exchange Interactions on the Emission of Energetic Neutral Atoms From Titan’s Induced Magnetosphere
+Influence of Europa’s Interaction With Jupiter’s Magnetospheric Plasma on the Detectability of Induction Signals From Its Subsurface Ocean
+Near‐ to mid‐infrared spectral differences between heavily and minimally space‐weathered surfaces of a single Ryugu particle: Implications for returned‐sample analyses and asteroid remote sensing
+WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations
+Omni Agents' Last Exam
+Reelvolve: Recursively Self-Evolving Code-Video Agents
+Learning the dynamics of clinical trajectories during hospitalization
+SkyCUA: Towards Real-Time Computer-Use Agents
+Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use
+VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout
+R-DiT: Recursive Diffusion Transformers
+Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?
+Learning Motion Correspondence for Generative Line-Art Inbetweening
+VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code
+WorldBind: Surfel-Anchored Memory for Persistent World Generation
+StreamingR2V: Towards Long and Interactive Reference-to-Video Generation
+WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model
+OCR Without Neural Nets
+Dory2.0 4B: A Looped Language Model That Teaches Itself
+From Pixels to Sounds -- Towards Native Omni-Modal Understanding
+PAMPA: Photos And Multilingual Polygon Annotations
+CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation
+Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents
+InMem: Your VLM Already Knows What to Remember in Streaming Video
+BlenderWorks: Can Multimodal Agents Do Real Work in Blender?
+WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion
+Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions
+Harvesting SWE Benchmarks from Wild Vibe Coding Sessions
+The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training
+TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation
+The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training
+When Offline Evaluation Picks the Wrong In-Context Agent
+VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds
+Image Generation Is Not Pixel Reconstruction
+Instant-RUA: Less Reasoning through Skill and Program Reuse
+Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention
+RoboVIF: Do Robots Follow What They Are Shown?
+ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction
+Paidex: Dense Interaction Caption is All You Need
+CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards
+Kinvas: Grounding World Action Models with Kinematic Canvases
+Soft-Matte Sky Purification for Low-Frequency Mottling in AI-Generated Images
+Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions
+DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models
+Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP
+Weight-Space Programming as Compilation
+DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation
