@@ -7267,3 +7267,21 @@ Weight-Space Programming as Compilation
 DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation
 In Search of Lost Consistency in Dataset Distillation
 Compiling Omni-Modality via Unified Programmatic Representation
+Charged Dust Migration in Lunar Shadowed Regions: Laboratory Simulation of Solar Wind Electron Deposition
+Comparison of Titan's Atmospheric Escape Processes Driven by the Saturn and Solar Winds Using 3D Magnetohydrodynamic Simulations
+Comparison of Titan's Atmospheric Escape Processes Driven by the Saturn and Solar Winds Using 3D Magnetohydrodynamic Simulations
+Low <sup>26</sup>Al in a spinel-rich CAI of probable cometary origin
+Regolith thickness inversion of the moon integrating ground-based and orbital microwave data
+Remote Sensing, Vol. 19, Pages 147: Evaluation of Corona Databases for Venus&mdash;Gaps to Cover and Suggestions for Analysis by Next Missions
+DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models
+webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?
+Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies
+Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation
+It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers
+CausalMix: Benchmarking Hybrid Causal Discovery with Language Models
+HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models
+The Return of Classical Operators: Medical Image Segmentation in the LLM Era
+Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning
+ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks
+PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning
+Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter
