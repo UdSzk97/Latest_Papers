@@ -7265,3 +7265,5 @@ DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Mod
 Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP
 Weight-Space Programming as Compilation
 DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation
+In Search of Lost Consistency in Dataset Distillation
+Compiling Omni-Modality via Unified Programmatic Representation
